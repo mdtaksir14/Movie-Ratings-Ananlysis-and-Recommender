@@ -1,0 +1,32 @@
+{
+  "split": {
+    "train_ratings": 80672,
+    "test_ratings": 20164,
+    "test_size": 0.2,
+    "random_state": 42,
+    "relevance_threshold": 4.0,
+    "top_k": 5
+  },
+  "metrics": [
+    {
+      "model": "User-Based CF",
+      "rmse": 0.8801,
+      "mae": 0.6678,
+      "precision@5": 0.0411,
+      "recall@5": 0.0176,
+      "evaluated_users": 604,
+      "fit_seconds": 0.99,
+      "eval_seconds": 15.18
+    },
+    {
+      "model": "Item-Based CF",
+      "rmse": 0.8597,
+      "mae": 0.6524,
+      "precision@5": 0.0503,
+      "recall@5": 0.0257,
+      "evaluated_users": 604,
+      "fit_seconds": 1.69,
+      "eval_seconds": 40.62
+    }
+  ]
+}
